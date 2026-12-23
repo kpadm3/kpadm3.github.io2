@@ -637,6 +637,9 @@ html[data-theme="light"] .heroX-enterprise article.hx-scan::after{background:lin
   html[data-theme="light"] .heroX-enterprise article small{white-space:normal!important}
 }
 @media(prefers-reduced-motion:reduce){html[data-theme="light"] .heroX-enterprise article.hx-scan::after{animation:none!important;opacity:.08!important}}
+/* Home only: the shared body corner glow shows as a hard-edged band above the opaque hero, so keep the plain gradient. */
+body{background:linear-gradient(180deg,#06101d 0%,#071321 57%,#040a12 100%)}
+html[data-theme="light"] body{background:linear-gradient(180deg,#f0f5fb 0%,#e8f0f8 57%,#f2f7fc 100%)}
 </style>
 <script>(() => { const s = localStorage.getItem('kp-theme'); const t = s || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); document.documentElement.setAttribute('data-theme', t); })();</script>
 </head>
